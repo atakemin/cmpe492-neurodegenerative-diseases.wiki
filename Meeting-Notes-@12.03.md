@@ -1,6 +1,6 @@
 ###
-📆 12th of March, 2016
-🕙 11:00
+📆 12th of March, 2016 <br/>
+🕙 11:00<br/>
 📍 The Office
 
 ### Agenda
